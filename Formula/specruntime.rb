@@ -1,5 +1,5 @@
 class Specruntime < Formula
-  desc "Stateful OpenAPI mock server in a single binary"
+  desc "Local single-binary OpenAPI specification runtime"
   homepage "https://github.com/dukewilliamsx/specruntime"
   version "1.0.0"
   license :cannot_represent
